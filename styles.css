@@ -32,6 +32,10 @@ body {
   padding: 0 1.25rem;
 }
 
+.content {
+  margin: 20px;
+}
+
 /* Header & Navigation */
 .site-header {
   background: var(--bg);
