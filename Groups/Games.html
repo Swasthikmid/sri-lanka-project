@@ -43,5 +43,12 @@
   scrolling="no"
   allowfullscreen>
 </iframe>
+<script>
+  fetch("https://vdk-viber-runtime-prod.bot.botpress.host/edge/bots/c4befebf-4059-44f0-8297-4d361a7d89c5/config")
+    .then((res) => res.json())
+    .then(({ webchat }) =>
+      VdkEdgeWebchat.mount({ ...webchat, mode: "bubble", baseUrl: "https://vdk-viber-runtime-prod.bot.botpress.host", botId: "c4befebf-4059-44f0-8297-4d361a7d89c5" })
+    )
+</script>
 </body>
   </html>

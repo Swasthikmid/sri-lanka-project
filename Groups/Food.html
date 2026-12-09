@@ -24,5 +24,12 @@
   <iframe src="https://docs.google.com/presentation/d/e/2PACX-1vTBYx0uMSzNYwSXnmLxUIZov9Xue-tEiivUWFLkr63lfYE9-Md-ct0q3j_K1-ayFHNlLCWhmGnTKLrU/pubembed?start=false&loop=true&delayms=0" frameborder="0" width="640" height="360" allowfullscreen="true"></iframe>
   <h3>Poster</h3>
   <img src="Assets/Sri Lankan Food Paradise.png" alt="">
-  </body>
+<script>
+  fetch("https://vdk-viber-runtime-prod.bot.botpress.host/edge/bots/c4befebf-4059-44f0-8297-4d361a7d89c5/config")
+    .then((res) => res.json())
+    .then(({ webchat }) =>
+      VdkEdgeWebchat.mount({ ...webchat, mode: "bubble", baseUrl: "https://vdk-viber-runtime-prod.bot.botpress.host", botId: "c4befebf-4059-44f0-8297-4d361a7d89c5" })
+    )
+</script>  
+</body>
   </html>
